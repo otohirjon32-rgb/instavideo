@@ -2,7 +2,7 @@ import telebot
 import requests
 from bs4 import BeautifulSoup
 
-TOKEN = "SENING_BOT_TOKENING"  # <-- bu yerga @BotFather dan olgan tokenni yozasan
+TOKEN = "8432735511:AAE2TPBblF2JduyAGDsAV2-QRH7qYqbO1lw"  # <-- bu yerga @BotFather dan olgan tokenni yozasan
 bot = telebot.TeleBot(TOKEN)
 
 def get_video(url):
